@@ -4,7 +4,7 @@ Type  | Flag  | Description | Range
 `(string)` | **id** | Set are id. This id is what **Areas** will search to find their **AreaConfig**. |
 `(int)` | **layer** | Overlapping areas will be resolved using this number. Higher numbers means higher priority. | [0,∞]
 `(CritterCfg)` | **general** | This modifiers will apply to every critter spawned in the area. |
-`(List<CritterCfg>)` | **specific** | Allows critter-specific modifications. | [0,∞]
+`(List<CritterCfg>)` | **specific** | Allows critter-specific modifications. |
 
 # Critter Config
 ## General
