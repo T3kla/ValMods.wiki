@@ -8,10 +8,10 @@ Type  | Flag  | Description | Range
 ## Level
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
-`(int)` | **level_max** | Set max level at which given critter can appear | [0,∞]
-`(int)` | **level_min** | Set min level at which given critter can appear | [0,level_max]
+`(int)` | **level_max** | Set max level at which given critter can appear | [1,∞]
+`(int)` | **level_min** | Set min level at which given critter can appear | [1,level_max]
 `(int)` | **level_lvlUpChance** | Set chance% of critter levelling up from min to max level. | [0,100]
-`(int)` | **level_fixed** | Fix critter level | [0,∞]
+`(int)` | **level_fixed** | Fix critter level | [1,∞]
 
 ## Health
 
