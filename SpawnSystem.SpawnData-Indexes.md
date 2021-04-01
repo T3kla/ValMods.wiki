@@ -1,4 +1,5 @@
-Since names are case sensitive, this are their exact strings.
+Since the system is... a little weird, we have to resort to indexes to modify SpawnData.
+
 
 --Index-- | --Name-- | --Critter-- | --Biome--
 :---: | :---: | :---: | :---:
