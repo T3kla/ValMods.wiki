@@ -1,6 +1,5 @@
+# Indexes
 Since the system is... a little weird, we have to resort to indexes to modify SpawnData.
-
-
 --Index-- | --Name-- | --Critter-- | --Biome--
 :---: | :---: | :---: | :---:
 `0` | deer | Deer | ---
