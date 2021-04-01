@@ -1,5 +1,3 @@
-# Critter Config
-
 Example:
 ```
 {
