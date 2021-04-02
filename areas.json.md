@@ -1,8 +1,8 @@
 Example:
 ```
-[
-    {
-        "id": "area_1",
+{
+    "area_0": {
+        "id": "area_0",
         "cfg_id": "cfg_1",
         "layer": 1,
         "display_name": "Isle of Not Death",
@@ -13,8 +13,8 @@ Example:
             "z": 0
         }
     },
-    {
-        "id": "area_2",
+    "area_1": {
+        "id": "area_1",
         "cfg_id": "cfg_2",
         "layer": 2,
         "display_name": "Isle of Death",
@@ -25,7 +25,7 @@ Example:
             "z": 0
         }
     }
-]
+}
 ```
 
 ## Flags
