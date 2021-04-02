@@ -31,7 +31,8 @@ Example:
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
-`string` | **id** | Set are id. This id is what **Areas** will search to find their **AreaConfig**. |
+`string` | **id** | The id of the area. |
+`string` | **cfg_id** | This id corresponds to the config you want to stablish in this area. |
 `int` | **layer** | Overlapping areas will be resolved using this number. Higher numbers means higher priority. | [0,100]
 `string` | **display_name** | Name that will appear on screen when player moves between areas. |
 `int` | **inner_radius** | Inner radios of the area. | [0,outter_radius)
