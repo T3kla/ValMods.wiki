@@ -28,6 +28,13 @@ Example:
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
+`int` | **group_size_max** | Set group max spawn size. | [group_size_min,∞]
+`int` | **group_size_min** | Set group min spawn size. | [1,group_size_max]
+`int` | **group_radius** |  | [1,∞]
+`bool` | **spawn_at_day** |  | 
+`bool` | **spawn_at_night** | 
+`int` | **max_altitude** |  | [1,∞]
+`int` | **max_altitude** |  | [1,∞]
 
 ## Indexes
 Since the system is... a little weird, we have to resort to indexes to modify SpawnData.
