@@ -1,3 +1,49 @@
+Example:
+```
+{
+    "cfg_0": {
+        "Spawner_Blob": {
+            "max_level": 2,
+            "min_level": 4,
+            "levelUp_chance": 13,
+            "respawn_time_minutes": 0,
+            "trigger_distance": 30,
+            "trigger_noise": 0,
+            "spawn_at_day": true,
+            "spawn_at_night": false,
+            "require_spawn_area": false,
+            "spawn_in_player_base": false,
+            "set_patrol_spawn_point": false
+        }
+    },
+    "cfg_1": {
+        "Spawner_BlobElite": {
+            "max_level": 1,
+            "min_level": 3,
+            "levelUp_chance": 50,
+            "respawn_time_minutes": 0,
+            "trigger_distance": 60,
+            "trigger_noise": 0,
+            "spawn_at_day": true,
+            "spawn_at_night": true,
+            "require_spawn_area": false,
+            "spawn_in_player_base": false,
+            "set_patrol_spawn_point": false
+        }
+    }
+}
+```
+
+## Flags
+Type  | Flag  | Description | Range
+:---: | :---: | ----------- | :---:
+`int` | **max_level** | Set group max spawn size. | [group_size_min,∞]
+`int` | **min_level** | Set group min spawn size. | [1,group_size_max]
+`int` | **levelUp_chance** |  | [1,∞]
+`bool` | **respawn_time_minutes** |  | 
+`bool` | **trigger_distance** | 
+`int` | **max_altitude** |  | [1,∞]
+`int` | **max_altitude** |  | [1,∞]
 
 ## Prefab Names
 Since the system is... a little weird, we have to resort to prefab names to modify creature spawners.
