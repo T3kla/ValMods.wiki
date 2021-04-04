@@ -1,4 +1,4 @@
-# Spawn System
+# SpawnSystem
 SpawnSystem is the spawning system responsible for general world spawning. Most boars, deer, fish and wandering greydwarfs spawn using this system.
 This system uses a list m_spawners which contains SpawnSystem.SpawnData objects, which are the ones responsible for spawning critters in different ways.
 
