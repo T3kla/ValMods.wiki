@@ -1,5 +1,5 @@
 Example:
-```
+```json
 {
     "cfg_0": {
         "Spawner_Blob": {
