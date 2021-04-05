@@ -1,6 +1,3 @@
-# SpawnArea
-**SpawnArea** is the spawning system that destructible spawners have. They implement a list called **prefabs** that, contrary to its name, contains a weighted list of **SpawnArea.SpawnData** objects which specifies which critters to spawn.
-
 # Example:
 ```json
 {
