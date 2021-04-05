@@ -1,14 +1,5 @@
-# Areas
-You can check Areas documentation [here](https://github.com/T3kla/ValMods/wiki/Areas).
+Just look at the sidebar.
 
-# Auto Repair
-Placeholder
+If it is not there, there is no documentation for it.
 
-# Building Unleashed
-Placeholder
-
-# Colorful Signs
-Placeholder
-
-# Remove Death Pin
-Placeholder
+You can ask for it in Issues tho ¯\_(ツ)_/¯
