@@ -1,5 +1,5 @@
 # Areas
-You can check Areas documentation here.
+You can check Areas documentation [here](https://github.com/T3kla/ValMods/wiki/Areas).
 
 # Auto Repair
 Placeholder
