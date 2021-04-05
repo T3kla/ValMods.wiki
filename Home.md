@@ -1,1 +1,2 @@
-Welcome to the ValMods wiki!
+# Areas
+You can check Areas documentation here.
