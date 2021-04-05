@@ -1,6 +1,3 @@
-# CreatureSpawner
-**CreatureSpawner** is responsible for spawning specific critters in specific locations. For example: surtlings, elite blobs in front of swamp dungeons or boars in abandoned villages.
-
 # Example:
 ```json
 {
