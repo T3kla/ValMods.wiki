@@ -1,5 +1,4 @@
 # Areas
-**Areas** is a mod designed to allow very detailed granularity. This is achieved creating zones with different spawning rules.
 The document **areas.json** stablishes this zones. Their properties are retrieved via the field **cfg_id**.
 
 # Example:
