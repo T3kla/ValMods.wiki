@@ -1,6 +1,3 @@
-# Areas
-The document **areas.json** stablishes this zones. Their properties are retrieved via the field **cfg_id**.
-
 # Example:
 ```json
 {
