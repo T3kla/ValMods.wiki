@@ -1,4 +1,4 @@
-## [Areas](https://github.com/T3kla/ValMods/wiki/Areas)
+### [Areas](https://github.com/T3kla/ValMods/wiki/Areas)
 * [areas.json](https://github.com/T3kla/ValMods/wiki/areas.json)
 * [critters.json](https://github.com/T3kla/ValMods/wiki/critters.json)
 * [ss_data.json](https://github.com/T3kla/ValMods/wiki/ss_data.json)
