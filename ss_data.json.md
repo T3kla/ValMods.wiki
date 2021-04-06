@@ -30,14 +30,14 @@ There is a table further down in this document which details what keys like "0" 
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
-`bool` | **enabled** | asd | 
-`int` | **max_spawned** | asd | 
-`float` | **spawn_interval** | asd | 
-`float` | **spawn_chance** | asd | 
-`float` | **spawn_distance** | asd | 
-`float` | **spawn_radius_min** | asd | 
-`float` | **spawn_radius_max** | asd | 
-`string` | **required_global_key** | asd | 
+`bool` | **enabled** |  | 
+`int` | **max_spawned** |  | 
+`float` | **spawn_interval** |  | 
+`float` | **spawn_chance** |  | 
+`float` | **spawn_distance** |  | 
+`float` | **spawn_radius_min** |  | 
+`float` | **spawn_radius_max** |  | 
+`string` | **required_global_key** |  | 
 `int` | **group_size_max** | Set group max spawn size. | [group_size_min,∞]
 `int` | **group_size_min** | Set group min spawn size. | [1,group_size_max]
 `int` | **group_radius** |  | [1,∞]
