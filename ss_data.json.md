@@ -30,6 +30,14 @@ There is a table further down in this document which details what keys like "0" 
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
+`bool` | **enabled** | asd | 
+`int` | **max_spawned** | asd | 
+`float` | **spawn_interval** | asd | 
+`float` | **spawn_chance** | asd | 
+`float` | **spawn_distance** | asd | 
+`float` | **spawn_radius_min** | asd | 
+`float` | **spawn_radius_max** | asd | 
+`string` | **required_global_key** | asd | 
 `int` | **group_size_max** | Set group max spawn size. | [group_size_min,∞]
 `int` | **group_size_min** | Set group min spawn size. | [1,group_size_max]
 `int` | **group_radius** |  | [1,∞]
@@ -37,6 +45,14 @@ Type  | Flag  | Description | Range
 `bool` | **spawn_at_night** | 
 `int` | **max_altitude** |  | [1,∞]
 `int` | **max_altitude** |  | [1,∞]
+`float` | **min_tilt** |  | 
+`float` | **max_tilt** |  | 
+`bool` | **in_forest** |  | 
+`bool` | **outside_forest** |  | 
+`float` | **min_ocean_depth** |  | 
+`float` | **max_ocean_depth** |  | 
+`float` | **huntPlayer** |  | 
+`bool` | **groundOffset** |  | 
 
 ## Indexes
 Since the system is... a little weird, we have to resort to indexes to modify SpawnData.
