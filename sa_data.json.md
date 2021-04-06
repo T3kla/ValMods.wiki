@@ -42,7 +42,6 @@ Type  | Flag  | Description | Range
 `int` | **max_near** | Determines max "near" critters allowed. | [1,∞]
 `int` | **max_total** | Determines max "total" critters allowed. | [1,∞]
 `bool` | **on_ground_only** | Allow spawning on blocked locations. | 
-[1,∞]
 
 ## Prefab Names
 --Name-- | --Critters-- 
