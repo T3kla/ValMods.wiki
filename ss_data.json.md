@@ -51,8 +51,8 @@ Type  | Flag  | Description | Range
 `bool` | **outside_forest** |  | 
 `float` | **min_ocean_depth** |  | 
 `float` | **max_ocean_depth** |  | 
-`float` | **huntPlayer** |  | 
-`bool` | **groundOffset** |  | 
+`float` | **hunt_player** |  | 
+`bool` | **ground_offset** |  | 
 
 ## Indexes
 Since the system is... a little weird, we have to resort to indexes to modify SpawnData.
