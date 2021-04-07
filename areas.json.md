@@ -3,7 +3,7 @@
 {
     "area_0": {
         "id": "area_0",
-        "cfg_id": "cfg_0",
+        "cfg": "cfg_0",
         "layer": 1,
         "display_name": "Isle of Not Death",
         "inner_radious": 0,
@@ -15,7 +15,7 @@
     },
     "area_1": {
         "id": "area_1",
-        "cfg_id": "cfg_1",
+        "cfg": "cfg_1",
         "layer": 2,
         "display_name": "Isle of Death",
         "inner_radious": 300,
@@ -32,7 +32,7 @@
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
 `string` | **id** | The id of the area. |
-`string` | **cfg_id** | This id corresponds to the config you want to stablish in this area. |
+`string` | **cfg** | The id of the config you want to stablish in this area. |
 `int` | **layer** | Overlapping areas will be resolved using this number. Higher numbers means higher priority. | [0,100]
 `string` | **display_name** | Name that will appear on screen when player moves between areas. |
 `int` | **inner_radius** | Inner radios of the area. | [0,outter_radius)
