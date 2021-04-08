@@ -16,3 +16,11 @@ It uses a list **m_spawners** which contains **SpawnSystem.SpawnData** objects, 
 
 ### [SpawnArea](https://github.com/T3kla/ValMods/wiki/sa_data.json)
 **SpawnArea** is the spawning system that destructible spawners have. They implement a list called **prefabs** that, contrary to its name, contains a weighted list of **SpawnArea.SpawnData** objects which specifies which critters to spawn.
+
+# Planned Features
+* Modify monster parameters
+* Modify monster size
+* Balanced / Editable Monster loot
+* Modify monster damage / lvl by scaling parameters (player lvl, distance, world age...?)
+* Respawn Dungeons / Camps
+* Monster Variants
