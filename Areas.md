@@ -5,7 +5,7 @@ Areas is a mod designed to allow very granular modifications to the different sp
 The document **areas.json** is used to stablishes zones. This zones  Their properties are retrieved via the field **cfg_id**.
 
 ### [Critters](https://github.com/T3kla/ValMods/wiki/critters.json)
-When a critter is spawned, Areas intercept it and apply any modifications written in this file, when applies. This modifications are bound to the available components in monsters. Currently only part of the **Character** component is available for modification.
+When a critter is spawned, Areas intercept it and apply any modifications written in this file. Modifications are bound to the available components in monsters. Currently only part of the **Character** component is available for modification, but I'll be adding more.
 
 ### [SpawnSystem](https://github.com/T3kla/ValMods/wiki/ss_data.json)
 **SpawnSystem** is the spawning system responsible for general world spawning. Most Boars, Deer, Fish and wandering Greydwarfs spawn using this system.
