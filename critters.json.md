@@ -27,7 +27,7 @@
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---: 
---- | _**---Character Variables---**_ | ---------------------------------------------------- | 
+--- | _**--- Character Variables ---**_ | ---------------------------------------------------- | 
 `int` | **level_max** | Set max level at which given critter can appear | [1,∞]
 `int` | **level_min** | Set min level at which given critter can appear | [1,level_max]
 `int` | **level_lvlUpChance** | Set chance of critter levelling up from min to max level. | [0,100]
@@ -59,7 +59,7 @@ Type  | Flag  | Description | Range
 `float` | **health** |  | 
 `bool` | **stagger_when_blocked** |  | 
 `float` | **stagger_damage_factor** |  | 
------ | _**---Monster AI Variables---**_ | ---------------------------------------------------- | 
+----- | _**--- Monster AI Variables ---**_ | ---------------------------------------------------- | 
 `float` | **alert_range**  |  | 
 `bool` | **flee_if_hurt_when_target_cant_be_reached** |  | 
 `bool` | **flee_if_not_alerted** |  | 
