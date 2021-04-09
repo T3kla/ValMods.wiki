@@ -59,7 +59,7 @@ Type  | Flag  | Description | Range
 `float` | **health** |  | 
 `bool` | **stagger_when_blocked** |  | 
 `float` | **stagger_damage_factor** |  | 
------ | _**Monster AI Variables**_ | -------------------------------------------------------- | 
+----- | _**Monster AI Variables**_ | ---------------------------------------------------- | 
 `float` | **alert_range**  |  | 
 `bool` | **flee_if_hurt_when_target_cant_be_reached** |  | 
 `bool` | **flee_if_not_alerted** |  | 
