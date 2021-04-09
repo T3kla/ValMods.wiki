@@ -27,6 +27,7 @@
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
+--- | Character Variables | --- | 
 `int` | **level_max** | Set max level at which given critter can appear | [1,∞]
 `int` | **level_min** | Set min level at which given critter can appear | [1,level_max]
 `int` | **level_lvlUpChance** | Set chance% of critter levelling up from min to max level. | [0,100]
@@ -58,3 +59,29 @@ Type  | Flag  | Description | Range
 `float` | **health** |  | 
 `bool` | **stagger_when_blocked** |  | 
 `float` | **stagger_damage_factor** |  | 
+----- | _**Monster AI Variables**_ | ------------------------------------------------------------------------------------------ | 
+`float` | **alert_range**  |  | 
+`bool` | **flee_if_hurt_when_target_cant_be_reached** |  | 
+`bool` | **flee_if_not_alerted** |  | 
+`float` | **flee_if_low_health** |  | 
+`bool` | **circulate_while_charging** |  | 
+`bool` | **circulate_while_charging_flying** |  | 
+`bool` | **enable_hunt_player** |  | 
+`bool` | **attack_player_objects** |  | 
+`bool` | **attack_player_objects_when_alerted** |  | 
+`float` | **intercept_time_max** |  | 
+`float` | **intercept_time_min** |  | 
+`float` | **max_chase_distance** |  | 
+`float` | **min_attack_interval** |  | 
+`float` | **circle_target_interval** |  | 
+`float` | **circle_target_duration** |  | 
+`float` | **circle_target_distance** |  | 
+`bool` | **sleeping** |  | 
+`bool` | **noise_wakeup** |  | 
+`float` | **noise_range_scale** |  | 
+`float` | **wakeup_range** |  | 
+`bool` | **avoid_land** |  | 
+`float` | **consume_range** |  | 
+`float` | **consume_search_range** |  | 
+`float` | **consume_search_interval** |  | 
+`float` | **consume_heal** |  | 
