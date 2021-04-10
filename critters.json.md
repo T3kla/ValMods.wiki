@@ -27,11 +27,14 @@
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---: 
---- | _**--- Character Variables ---**_ | ---------------------------------------------------- | 
+--- | _**--- Custom Variables ---**_ | ---------------------------------------------------- | 
 `int` | **level_max** | Set max level at which given critter can appear | [1,∞]
 `int` | **level_min** | Set min level at which given critter can appear | [1,level_max]
 `int` | **level_lvlUpChance** | Set chance of critter levelling up from min to max level. | [0,100]
 `int` | **level_fixed** | Fix critter level | [1,∞]
+`string` | **color** | Set | 
+`float` | **size_multiplier** | Fix critter level | [1,∞] 
+--- | _**--- Character Variables ---**_ | ---------------------------------------------------- | 
 `float` | **crouch_speed** |  | 
 `float` | **walk_speed** |  | 
 `float` | **speed** |  | 
