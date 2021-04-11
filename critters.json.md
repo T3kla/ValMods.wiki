@@ -32,8 +32,8 @@ Type  | Flag  | Description | Range
 `int` | **level_min** | Set min level at which given critter can appear | [1,level_max]
 `int` | **level_lvlUpChance** | Set chance of critter levelling up from min to max level. | [0,100]
 `int` | **level_fixed** | Fix critter level | [1,∞]
-`string` | **color** | Set the albedo color for the critter in hex format. White is used as default so you can't tint it white. | [#000000,#ffffff]
-`float` | **size_multiplier** | Multiplies critter size by given amount. A value of 2 will double the size while a value of 0.5 will half it. | [0.1,50] 
+`string` | **color** | Hex format: #, 00-red, 00-green, 00-blue, 00-alpha. Alpha have to be pretty low for the original texture to be visible. Use values from 20 to 40 aprox. | [#00000024, #ffffff24]
+`float` | **size** | Multiplies critter size by given amount. A value of 2 will double the size while a value of 0.5 will half it. | [0.1,50] 
 --- | _**--- Character Variables ---**_ | ---------------------------------------------------- | 
 `float` | **crouch_speed** |  | 
 `float` | **walk_speed** |  | 
