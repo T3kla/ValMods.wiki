@@ -62,6 +62,35 @@ Type  | Flag  | Description | Range
 `float` | **health** |  | 
 `bool` | **stagger_when_blocked** |  | 
 `float` | **stagger_damage_factor** |  | 
+----- | _**--- Base AI Variables ---**_ | ---------------------------------------------------- | 
+`string` | **path_agent_type** | Humanoid, TrollSize, HugeSize, HorseSize, HumanoidNoSwim, HumanoidAvoidWater, Fish, Wolf, BigFish, GoblinBruteSize, HumanoidBigNoSwim | 
+`float` | **view_range** |  | 
+`float` | **view_angle** |  | 
+`float` | **hear_range** |  | 
+`float` | **idle_sound_interval** |  | 
+`float` | **idle_sound_chance** |  | 
+`float` | **move_min_angle** |  | 
+`bool` | **smooth_movement** |  | 
+`bool` | **serpent_movement** |  | 
+`float` | **serpent_turn_radius** |  | 
+`float` | **jump_interval** |  | 
+`float` | **random_circle_interval** |  | 
+`float` | **random_move_interval** |  | 
+`float` | **random_move_range** |  | 
+`bool` | **random_fly** |  | 
+`float` | **chance_to_takeoff** |  | 
+`float` | **chance_to_land** |  | 
+`float` | **ground_duration** |  | 
+`float` | **air_duration** |  | 
+`float` | **max_land_altitude** |  | 
+`float` | **fly_altitude_min** |  | 
+`float` | **fly_altitude_max** |  | 
+`float` | **takeoff_time** |  | 
+`bool` | **avoid_fire** |  | 
+`bool` | **afraid_of_fire** |  | 
+`bool` | **avoid_water** |  | 
+`string` | **spawn_message** |  | 
+`string` | **death_message** |  | 
 ----- | _**--- Monster AI Variables ---**_ | ---------------------------------------------------- | 
 `float` | **alert_range**  |  | 
 `bool` | **flee_if_hurt_when_target_cant_be_reached** |  | 
