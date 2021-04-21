@@ -32,13 +32,22 @@ cfg_1:
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---: 
---- | _**--- Custom Variables ---**_ | ---------------------------------------------------- | 
-`int` | **level_max** | Set max level at which given critter can appear. | [level_min,∞]
+--- | _**--- Flat Modifiers---**_ | ---------------------------------------------------- | 
 `int` | **level_min** | Set min level at which given critter can appear. | [1,level_max]
+`int` | **level_max** | Set max level at which given critter can appear. | [level_min,∞]
 `int` | **level_lvlUpChance** | Set chance of critter levelling up from min to max level. | [0,100]
 `int` | **level_fixed** | Overrides critter level. | [1,∞]
+`float` | **health_multi** | Multiplies base critter health by this amount. | [1,∞]
+`float` | **damage_multi** | Multiplies base critter damage by this amount. | [1,∞]
 `string` | **color** | Hex format: #, 00-red, 00-green, 00-blue, 00-alpha. Alpha have to be pretty low for the original texture to be visible. Use values from 20 to 40 aprox. | [#00000024, #ffffff24]
-`float` | **size** | Multiplies critter size by given amount. A value of 2 will double the size while a value of 0.5 will half it. | [0.1,50] 
+`float` | **size** | Multiplies critter size by given amount. A value of 2 will double the size while a value of 0.5 will halve it. | [0.1,50] 
+--- | _**--- Scale Modifiers---**_ | ---------------------------------------------------- | 
+`int` | **level_min** | Adds some value to "level_min" whenever conditions are met. | 
+`int` | **level_max** | Adds some value to "level_max" whenever conditions are met. | 
+`int` | **level_lvlUpChance** | Adds some value to "level_lvlUpChance" whenever conditions are met. | 
+`int` | **level_fixed** | Adds some value to "level_fixed" whenever conditions are met. | 
+`float` | **health_multi** | Multiplies base "health_multi" by some value whenever conditions are met. | 
+`float` | **damage_multi** | Multiplies base "damage_multi" by some value whenever conditions are met. | 
 --- | _**--- Character Variables ---**_ | ---------------------------------------------------- | 
 `float` | **crouch_speed** |  | 
 `float` | **walk_speed** |  | 
