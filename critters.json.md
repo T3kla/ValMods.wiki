@@ -1,27 +1,32 @@
 ## Example:
-```json
-{
-    "cfg_0": {
-        "Greyling": {
-            "level_min": 2,
-            "level_max": 3,
-            "level_lvlUpChance": 10
-        },
-        "Greydwarf": {
-            "level_min": 2,
-            "level_max": 3,
-            "level_lvlUpChance": 30
-        }
-    },
-    "cfg_1": {
-        "Troll": {
-            "level_fixed": 5
-        },
-        "Greydwarf_Shaman": {
-            "level_fixed": 5
-        }
-    }
-}
+```yaml
+cfg_0:
+    Boar:
+        level_min: 1
+        level_max: 3
+        level_lvlUpChance: 25
+        health_multi: 1.8
+        damage_multi: 1.2
+        size: 1.2
+        color: "#FF001824"
+        scale_by_day:
+            level_min: { days: 60, value: 1 }
+            level_max: { days: 60, value: 1 }
+            health_multi: { days: 60, value: 2 }
+            damage_multi: { days: 60, value: 1.2 }
+        scale_by_boss:
+            level_min: { moder: 1, bonemass: 1, yagluth: 1 }
+            level_max: { eikthyr: 1, the_elder: 1 }
+            level_lvlUpChance: { eikthyr: 1, the_elder: 1 }
+            health_multi: { eikthyr: 1.1 }
+            damage_multi: { the_elder: 1 }
+    Greyling:
+        level_fixed: 2
+
+cfg_1:
+    Troll:
+        level_fixed: 3
+
 ```
 
 ## Flags
