@@ -9,6 +9,7 @@ cfg_0:
         spawn_at_day: true
         min_altitude: 0
         max_altitude: 1000
+
 cfg_1:
     1:
         group_size_min: 1
