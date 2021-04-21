@@ -1,4 +1,4 @@
-# Example:
+## Example:
 ```yaml
 area_0:
     name: "Ring 1"
