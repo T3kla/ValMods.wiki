@@ -18,10 +18,8 @@ area_1:
 ## Flags
 Type  | Flag  | Description | Range
 :---: | :---: | ----------- | :---:
-`string` | **id** | The id of the area. |
+`string` | **name** | The id of the area. |
 `string` | **cfg** | The id of the config you want to stablish in this area. |
 `int` | **layer** | Overlapping areas will be resolved using this number. Higher numbers means higher priority. | [0,100]
-`string` | **display_name** | Name that will appear on screen when player moves between areas. |
-`int` | **inner_radius** | Inner radios of the area. | [0,outter_radius)
-`int` | **outter_radius** | Outter radios of the area. | (inner_radius,∞]
+`int` | **radious** | x = inner radius, z = outer radius | 
 `Vector2` | **centre** | Centre point of the area. | [∞,∞]
