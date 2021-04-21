@@ -1,31 +1,18 @@
 ## Example:
-```json
-{
-    "area_0": {
-        "id": "area_0",
-        "cfg": "cfg_0",
-        "layer": 1,
-        "display_name": "Isle of Not Death",
-        "inner_radious": 0,
-        "outter_radious": 300,
-        "centre": {
-            "x": 0,
-            "z": 0
-        }
-    },
-    "area_1": {
-        "id": "area_1",
-        "cfg": "cfg_1",
-        "layer": 2,
-        "display_name": "Isle of Death",
-        "inner_radious": 300,
-        "outter_radious": 20000,
-        "centre": {
-            "x": 0,
-            "z": 0
-        }
-    }
-}
+```yaml
+area_0:
+    name: "Ring 1"
+    cfg: "cfg_0"
+    layer: 1
+    centre: { x: 0, z: 0 }
+    radious: { x: 0, z: 600 }
+
+area_1:
+    name: "Ring 2"
+    cfg: "cfg_1"
+    layer: 2
+    centre: { x: 0, z: 0 }
+    radious: { x: 600, z: 20000 }
 ```
 
 ## Flags
