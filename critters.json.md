@@ -19,7 +19,7 @@ cfg_0:
             level_max: { eikthyr: 1, the_elder: 1 }
             level_lvlUpChance: { eikthyr: 1, the_elder: 1 }
             health_multi: { eikthyr: 1.1 }
-            damage_multi: { the_elder: 1 }
+            damage_multi: { the_elder: 1.2 }
     Greyling:
         level_fixed: 2
 
