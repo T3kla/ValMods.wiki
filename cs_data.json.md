@@ -10,6 +10,7 @@ cfg_0:
         require_spawn_area: false
         spawn_in_player_base: false
         set_patrol_spawn_point: false
+
 cfg_1:
     Spawner_BlobElite:
         respawn_time_minutes: 0
