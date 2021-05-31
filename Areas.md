@@ -1,4 +1,4 @@
-Areas is a mod designed to allow very granular modifications to the different spawning systems Valheim has for spawning stuff. To help this endeavour, the different systems are modified through different files for easy identification. The reality of it is that 
+Areas is a mod designed to allow very granular modifications to the different spawning systems in Valheim. To help this endeavour, the systems are modified through specific YAML files for easy identification.
 
 ‎<p align="center">[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E04DO7O)</p>
 
