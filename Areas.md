@@ -12,7 +12,13 @@ Areas is a mod designed to allow very granular modifications to the different sp
   * `-p 0,0,0` Will generate the critter in the point x = 0, y = 0, z = 0
   * `not stated` Will search a patch of floor 5 units in front of your character and set it as spawn point
 
-**Create Spawner**: `acs [critterName] -p [x:float, y:float, z:float] -t [respawn_time:float] -d [respawn_at_day:bool] -n [respawn_at_night:bool]`
+**Create Spawner**: `acs [critter_name] -p [x,y,z] -t [respawn_time] -d [respawn_at_day] -n [respawn_at_night]`
+* `-p [x,y,z]` Where to spawn the critter. Use cases:
+  * `-p 0,0,0` Will generate the critter in the point x = 0, y = 0, z = 0
+  * `not stated` Will search a patch of floor 5 units in front of your character and set it as spawn point
+* `-t [respawn_time]` Minutes it takes the spawner to check if it should spawn a new critter. Use cases:
+  * `-t 1` Will check to spawn a new critter 1 minute after the death of the previous critter.
+  * `not stated` Set a 30 minutes wait time.
 
 **List Spawners**: `als`
 
