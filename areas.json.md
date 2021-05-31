@@ -2,17 +2,20 @@
 ```yaml
 area_0:
     name: "Ring 1"
-    cfg: "cfg_0"
+    cfg: "ring_1_cfg"
     layer: 1
-    centre: { x: 0, z: 0 }
-    radious: { x: 0, z: 600 }
+    passthrough: true
+    centre: [0, 0]
+    radius: [0, 600]
 
 area_1:
     name: "Ring 2"
-    cfg: "cfg_1"
+    cfg: "ring_2_cfg"
     layer: 2
-    centre: { x: 0, z: 0 }
-    radious: { x: 600, z: 20000 }
+    passthrough: true
+    centre: [0, 0]
+    radius: [600, 20000]
+
 ```
 
 ## Flags
