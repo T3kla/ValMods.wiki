@@ -24,5 +24,6 @@ Type  | Flag  | Description | Range
 `string` | **name** | The id of the area. |
 `string` | **cfg** | The id of the config you want to stablish in this area. |
 `int` | **layer** | Overlapping areas will be resolved using this number. Higher numbers means higher priority. | [0,100]
-`int` | **radious** | x = inner radius, z = outer radius | 
+`bool` | **passthrough** | Prevent the area check to fall to the next area in the layer prority. | 
 `Vector2` | **centre** | Centre point of the area. | [∞,∞]
+`Vector2` | **radios** | Radios as: [inner, outer] | [∞,∞]
