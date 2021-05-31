@@ -1,6 +1,7 @@
 ## [Areas](https://github.com/T3kla/ValMods/wiki/Areas)
 * [areas.yaml](https://github.com/T3kla/ValMods/wiki/areas.yaml)
 * [critters.yaml](https://github.com/T3kla/ValMods/wiki/critters.yaml)
+* [variants.yaml](https://github.com/T3kla/ValMods/wiki/variants.yaml)
 * [ss_data.yaml](https://github.com/T3kla/ValMods/wiki/ss_data.yaml)
 * [cs_data.yaml](https://github.com/T3kla/ValMods/wiki/cs_data.yaml)
 * [sa_data.yaml](https://github.com/T3kla/ValMods/wiki/sa_data.yaml)
