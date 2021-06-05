@@ -1,4 +1,5 @@
 ## [Areas](https://github.com/T3kla/ValMods/wiki/Areas)
+* [Commands](https://github.com/T3kla/ValMods/wiki/Commands)
 * [areas.yaml](https://github.com/T3kla/ValMods/wiki/areas.yaml)
 * [critters.yaml](https://github.com/T3kla/ValMods/wiki/critters.yaml)
 * [variants.yaml](https://github.com/T3kla/ValMods/wiki/variants.yaml)
