@@ -14,7 +14,7 @@ When a critter is spawned, Areas intercept it and apply any modifications writte
 
 ### [SpawnSystem](https://github.com/T3kla/ValMods/wiki/ss_data.json)
 **SpawnSystem** is the spawning system responsible for general world spawning. Most Boars, Deer, Fish and wandering Greydwarfs spawn using this system.
-It uses a list **m_spawners** which contains **SpawnSystem.SpawnData** objects, which are the ones responsible for spawning critters according to the data they contain.
+It uses a list **m_spawners** which contains **SpawnSystem.SpawnData** objects, which are responsible for spawning critters according to the data they contain.
 
 ### [CreatureSpawner](https://github.com/T3kla/ValMods/wiki/cs_data.json)
 **CreatureSpawner** is responsible for spawning specific critters in specific locations. For example: Surtlings, Elite_Blobs in front of swamp dungeons or Boars in abandoned villages.
