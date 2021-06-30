@@ -3,6 +3,9 @@ Areas is a mod designed to allow very granular modifications to the different sp
 ‎<p align="center">[![ko-fi](https://ko-fi.com/img/githubbutton_sm.svg)](https://ko-fi.com/E1E04DO7O)</p>
 
 # Files Info
+### [Commands](https://github.com/T3kla/ValMods/wiki/Commands)
+Available commands and how to use them.
+
 ### [Areas](https://github.com/T3kla/ValMods/wiki/areas.json)
 The document **areas.json** is used to stablishes zones. This zones  Their properties are retrieved via the field **cfg_id**.
 
